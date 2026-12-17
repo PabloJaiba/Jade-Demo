@@ -1,0 +1,15 @@
+# Maven
+target/
+
+# JADE runtime files
+APDescription.txt
+MTPs-Main-Container.txt
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
